@@ -1,0 +1,65 @@
+ID,Title,Service,Type,Owner,OwnerStatus,Status,LastUpdated,LastReviewed,LastTested,Sections,Systems,HasSecret,URL
+RB-001,Card payments down in every café,Card payments,Incident,R. Salcedo,Left,Current,2026-01-20,,,When to use it;Steps;Verify;Rollback;Escalation,PAYGW-01;PAYGW-DB,No,https://fourth-coffee.example/wiki/pages/41007
+RB-002,Card terminal offline in one café,Card payments,Incident,Payments team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41014
+RB-003,Fail over the payments gateway,Card payments,Recovery,R. Salcedo,Left,Current,2026-02-11,,2025-08-19,When to use it;Steps;Verify;Rollback;Escalation,PAYGW-01,No,https://fourth-coffee.example/wiki/pages/41021
+RB-004,Renew the payments gateway certificate,Card payments,Maintenance,Payments team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41028
+RB-005,Till does not start,Café tills,Incident,Retail systems,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41035
+RB-006,Restore the tills database,Café tills,Recovery,Retail systems,Active,Current,2026-10-06,,2025-10-07,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41042
+RB-007,Till without a network: sell offline,Café tills,Incident,Retail systems,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41049
+RB-008,Local administrator of a till,Café tills,Access,M. Aguado,Active,Current,2025-11-12,2026-08-04,,When to use it;Steps;Verify;Rollback;Escalation,,Yes,https://fourth-coffee.example/wiki/pages/41056
+RB-009,Update the tills by region,Café tills,Maintenance,Retail systems,Active,Current,2026-10-06,,,Steps;Verify;Escalation,,No,https://fourth-coffee.example/wiki/pages/41063
+RB-010,Domain controller does not answer,Sign-in and identity,Incident,Identity team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41070
+RB-011,Recover Active Directory,Sign-in and identity,Recovery,Identity team,Active,Current,2026-10-06,2026-11-17,2026-10-21,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41077
+RB-012,Break-glass sign-in to Microsoft 365,Sign-in and identity,Access,Identity team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41084
+RB-013,Multi-factor sign-in down,Sign-in and identity,Incident,Identity team,Active,Current,2026-04-14,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41091
+RB-014,Sync from Active Directory stopped,Sign-in and identity,Incident,Identity team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41098
+RB-015,Month-end close stuck,ERP and finance,Incident,Business applications,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41105
+RB-016,ERP interfaces queue,ERP and finance,Incident,T. Carmona,Left,Current,2026-03-03,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41112
+RB-017,Release to the ERP,ERP and finance,Maintenance,Business applications,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41119
+RB-018,Café without Internet: 4G backup,Café network,Incident,Network team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41126
+RB-019,Replace a café router,Café network,Maintenance,Network team,Active,Current,2026-05-19,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41133
+RB-020,Core switch of the head office,Café network,Incident,Network team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41140
+RB-021,Points not added in the loyalty app,Loyalty app,Incident,Digital team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41147
+RB-022,Loyalty app: release and go back,Loyalty app,Maintenance,Digital team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41154
+RB-023,Roaster does not receive the recipe,Roastery production system,Incident,Plant IT,Active,Current,2025-09-16,,,When to use it;Steps;Verify;Rollback;Escalation,PLANT-SQL01,No,https://fourth-coffee.example/wiki/pages/41161
+RB-024,Recover the production system,Roastery production system,Recovery,Plant IT,Active,Current,2026-10-06,,2026-06-03,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41168
+RB-025,Patch the plant servers,Roastery production system,Maintenance,,,Current,2025-10-28,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41175
+RB-026,Delivery notes not printed,Warehouse and deliveries,Incident,T. Carmona,Left,Current,2026-05-05,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41182
+RB-027,Handheld scanner without stock data,Warehouse and deliveries,Incident,Business applications,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41189
+RB-028,Load the carrier's rates,Warehouse and deliveries,Procedure,Business applications,Active,Current,2026-06-09,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41196
+RB-029,Mail not arriving from outside,Email and Teams,Incident,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41203
+RB-030,Shared mailbox: create and hand over,Email and Teams,Access,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41210
+RB-031,Teams calls with no audio,Email and Teams,Incident,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41217
+RB-032,File server full,File shares,Incident,Infrastructure team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41224
+RB-033,Restore a folder,File shares,Recovery,Infrastructure team,Active,Current,2026-10-06,2026-11-17,2026-09-15,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41231
+RB-034,Give access to a folder,File shares,Access,,,Current,2026-02-24,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41238
+RB-035,Backup job failed,Backup,Incident,Infrastructure team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41245
+RB-036,Restore a whole server,Backup,Recovery,Infrastructure team,Active,Current,2026-10-06,,2026-09-15,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41252
+RB-037,Change the backup copy off site,Backup,Maintenance,Infrastructure team,Active,Current,2025-07-08,,,When to use it;Steps;Verify;Rollback;Escalation,NAS-MAD-02,No,https://fourth-coffee.example/wiki/pages/41259
+RB-038,Host not responding,Virtual servers,Incident,Infrastructure team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41266
+RB-039,Datastore almost full,Virtual servers,Incident,Infrastructure team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41273
+RB-040,Move the servers to the second room,Virtual servers,Recovery,Infrastructure team,Active,Current,2026-10-06,,2026-06-03,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41280
+RB-041,Patch the hosts,Virtual servers,Maintenance,Infrastructure team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41287
+RB-042,VPN: a user cannot connect,VPN,Incident,Network team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41294
+RB-043,VPN: a user cannot connect,VPN,Incident,,,Current,2025-04-02,,,When to use it;Steps;Verify;Rollback;Escalation,VPN-ASA-01,No,https://fourth-coffee.example/wiki/pages/41301
+RB-044,VPN concentrator down,VPN,Incident,Network team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41308
+RB-045,Monitoring itself is down,Monitoring,Incident,IT operations,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41315
+RB-046,Add a server to monitoring,Monitoring,Procedure,IT operations,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41322
+RB-047,Silence alerts in a change,Monitoring,Procedure,IT operations,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41329
+RB-048,Prepare a laptop,Laptops,Procedure,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41336
+RB-049,Lost or stolen laptop,Laptops,Incident,Workplace team,Active,Current,2026-10-06,2026-11-17,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41343
+RB-050,Laptop asks for the recovery key,Laptops,Incident,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41350
+RB-051,Label printer prints blank,Label printers,Incident,R. Salcedo,Left,Current,2025-05-13,,,Steps;Escalation,,No,https://fourth-coffee.example/wiki/pages/41357
+RB-052,Enrol a course in the training portal,Training portal,Procedure,Business applications,Active,Current,2026-01-15,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41364
+RB-053,Meeting room with no video,Meeting rooms,Incident,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41371
+RB-054,Restart a meeting room,Meeting rooms,Incident,Workplace team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41378
+RB-055,Time clock does not register,Time clocks,Incident,,,Current,2025-03-11,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41385
+RB-056,Stock count does not upload,Stock counting app,Incident,Retail systems,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41392
+RB-057,Expense report rejected by the ERP,Expense tool,Incident,Business applications,Active,Current,2026-04-21,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41399
+RB-058,New code for the visitor Wi-Fi,Visitor Wi-Fi,Procedure,Network team,Active,Current,2026-10-06,,,When to use it;Steps;Verify;Rollback;Escalation,,No,https://fourth-coffee.example/wiki/pages/41406
+RB-059,Online orders: first notes,Online orders,Incident,Digital team,Active,Draft,2026-08-25,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41413
+RB-060,Menu boards: who to call,Digital menu boards,Incident,Retail systems,Active,Draft,2026-06-16,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41420
+RB-061,ERP recovery,ERP and finance,Recovery,T. Carmona,Left,Draft,2026-02-02,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41427
+RB-062,Plant network diagram,Roastery production system,Procedure,Plant IT,Active,Draft,2026-12-09,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41434
+RB-063,Fax gateway,Email and Teams,Incident,Workplace team,Active,Archived,2021-05-04,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41441
+RB-064,Old payments terminal,Card payments,Incident,R. Salcedo,Left,Archived,2022-02-15,,,Steps,,No,https://fourth-coffee.example/wiki/pages/41448

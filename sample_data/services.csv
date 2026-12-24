@@ -1,0 +1,25 @@
+Service,Tier,Owner,NeedsRecovery
+Card payments,1,Payments team,Yes
+Café tills,1,Retail systems,Yes
+Online orders,1,Digital team,Yes
+Sign-in and identity,1,Identity team,Yes
+ERP and finance,1,Business applications,Yes
+Café network,1,Network team,No
+Loyalty app,2,Digital team,No
+Roastery production system,2,Plant IT,Yes
+Warehouse and deliveries,2,Business applications,No
+Email and Teams,2,Workplace team,No
+File shares,2,Infrastructure team,Yes
+Backup,2,Infrastructure team,Yes
+Virtual servers,2,Infrastructure team,Yes
+VPN,2,Network team,No
+Monitoring,2,IT operations,No
+Laptops,2,Workplace team,No
+Label printers,3,Workplace team,No
+Training portal,3,Business applications,No
+Meeting rooms,3,Workplace team,No
+Time clocks,3,Business applications,No
+Digital menu boards,3,Retail systems,No
+Stock counting app,3,Retail systems,No
+Expense tool,3,Business applications,No
+Visitor Wi-Fi,3,Network team,No

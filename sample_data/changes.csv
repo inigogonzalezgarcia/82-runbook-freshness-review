@@ -1,0 +1,14 @@
+Date,Change,Service,Title,AffectsRunbooks
+2025-06-12,CHG-1984,VPN,New VPN concentrator,Yes
+2026-02-17,CHG-2168,Roastery production system,Production database moved to a new server,Yes
+2026-03-18,CHG-2207,Card payments,"New payments gateway, the old server retired",Yes
+2026-04-28,CHG-2249,File shares,Access to folders by group only,Yes
+2026-04-30,CHG-2252,Backup,Off-site copy to immutable storage,Yes
+2026-05-12,CHG-2261,ERP and finance,Interfaces moved to the new integration server,Yes
+2026-06-02,CHG-2284,Laptops,Windows 11 on every laptop,Yes
+2026-06-23,CHG-2302,Café network,New router model for the cafés,Yes
+2026-07-07,CHG-2318,Sign-in and identity,Number matching for multi-factor sign-in,Yes
+2026-07-21,CHG-2333,Warehouse and deliveries,New carrier connected,Yes
+2026-08-18,CHG-2360,Meeting rooms,Room system update,Yes
+2026-09-22,CHG-2391,Card payments,Gateway update to the autumn release,Yes
+2026-12-01,CHG-2455,Café tills,Christmas prices,No
